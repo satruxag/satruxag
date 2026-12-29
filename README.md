@@ -1,6 +1,6 @@
 # Rosario Giordano
 
-**Senior Sysadmin, DBA & DevOps Engineer** — Agrigento, Italy · 20+ years in IT operations.
+**Senior Sysadmin, DBA & DevOps Engineer** — Agrigento, Italy · in IT operations since 2007.
 
 I write practical guides on Linux, Oracle, Cloud, Cybersecurity and DevOps at
 **[dodoo.it](https://www.dodoo.it/)** — about me:
